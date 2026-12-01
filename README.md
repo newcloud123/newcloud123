@@ -10,30 +10,34 @@
 
 ## About
 
-I work on deep learning and multimodal perception, with hands-on experience across:
+I work on deep learning and multimodal perception — mostly around segmentation, detection, and making inference faster. Some things I've spent time on:
 
-- **Segmentation:** semantic, instance, and panoptic segmentation
+- **Segmentation:** semantic, instance, and panoptic segmentation; mask post-processing and inference speedups for YOLO-style models
 - **Detection & recognition:** object detection, fine-grained recognition, classification
 - **Image enhancement:** super-resolution and change detection
 - **Generative models:** diffusion models and text-to-image generation
 - **Large models:** LLMs, multimodal models, and multimodal fine-grained recognition
 
-## Open-source focus
+## Open source
 
-I am currently building deeper involvement in open source by studying active projects, analyzing real issues, and contributing verified fixes and documentation. My focus is on changes that are reproducible on a single GPU or CPU, with clear benchmarks and minimal dependency overhead.
+I contribute to projects I actually use. Lately that's been:
 
-Current focus areas:
+- `huggingface/diffusers` — modular pipelines, variant initialization, VAE tiling
+- `huggingface/peft`, `huggingface/transformers` — adapter dtype handling, CLI fixes
+- `ultralytics/ultralytics` — segmentation inference and mask post-processing
+- vision-language and diffusion repos where the fix is small, testable, and useful
 
-- `huggingface/diffusers`: modular pipelines and variant initialization correctness
-- `ultralytics/ultralytics`: segmentation inference efficiency and mask post-processing
-- vision-language and diffusion projects with practical, well-scoped contribution paths
+I care about changes that reproduce on a single GPU (or CPU) without a huge checkpoint or a stack of new dependencies.
 
-## How I work
+## Currently
 
-- Reproduce before proposing a fix.
-- Keep verification lightweight: no huge checkpoints, no specialized hardware unless necessary.
-- Prefer precise regression tests over broad, unverified refactors.
-- Document the hardware, dependencies, and exact commands used for every result.
+- Digging into segmentation inference bottlenecks and mask post-processing
+- Reading up on VLA models and multimodal fine-grained recognition
+- Filing fixes where a regression test actually fails before the change
+
+## Stack
+
+Python · PyTorch · CUDA · Hugging Face · Ultralytics · PaddlePaddle
 
 ## Contact
 
